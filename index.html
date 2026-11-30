@@ -3433,10 +3433,12 @@ aside.sidebar nav.topnav a b {
     text-shadow:-1px -1px 0 #762000,
                  1px 1px 0 #762000 !important;
 }
-/* HIỂN THỊ TOÀN BỘ BANNER TRÊN ĐIỆN THOẠI */
+
+/* HIỂN THỊ ĐẦY ĐỦ BANNER TRÊN ĐIỆN THOẠI */
 @media screen and (max-width:700px){
 
     .hero-banner{
+        display:block !important;
         width:100% !important;
         height:auto !important;
         min-height:0 !important;
@@ -3447,6 +3449,20 @@ aside.sidebar nav.topnav a b {
         background-repeat:no-repeat !important;
 
         overflow:hidden !important;
+        margin:9px 0 0 !important;
+        padding:0 !important;
+    }
+
+    .hero-banner::before{
+        display:none !important;
+    }
+
+    .hero-banner::after{
+        display:none !important;
+    }
+
+    .hero-copy{
+        display:none !important;
     }
 
 }
