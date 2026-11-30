@@ -3475,33 +3475,40 @@ aside.sidebar nav.topnav a b {
         isolation:isolate !important;
     }
 
+    /* HIỂN THỊ ĐẦY ĐỦ ẢNH PHONG CẢNH TRÊN ĐIỆN THOẠI */
+@media screen and (max-width:700px){
+
     .portal-main::before{
         content:"" !important;
         display:block !important;
         position:absolute !important;
-        z-index:-1 !important;
+        z-index:0 !important;
         top:0 !important;
         left:0 !important;
         right:0 !important;
-        height:360px !important;
 
-        background-image:
+        width:100% !important;
+        height:31.7vw !important;
+        min-height:0 !important;
+
+        background:
             linear-gradient(
                 180deg,
                 rgba(4,54,44,.08),
                 rgba(4,54,44,.05) 65%,
                 rgba(4,54,44,.18)
             ),
-            url("./banner-tran-dau-trang-hung-yen.png") !important;
+            url("./banner-tran-dau-trang-hung-yen.png")
+            center center / 100% 100% no-repeat !important;
 
-        background-position:center 43% !important;
-        background-size:cover !important;
-        background-repeat:no-repeat !important;
         pointer-events:none !important;
     }
 
-}
-</style></style>
+    .portal-main > *{
+        position:relative !important;
+        z-index:1 !important;
+    }
+}</style></style>
 </head>
 
 <body>
