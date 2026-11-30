@@ -1693,16 +1693,13 @@ button{font:inherit;cursor:pointer}
         padding:6px 8px;
     }
 
-  /* BANNER */
-.site-hero{
-    width:100%;
-    height:auto;
-    aspect-ratio:1280 / 235;
-    background-size:100% 100%;
-    background-position:center center;
-    background-repeat:no-repeat;
-    overflow:hidden;
-}
+    /* BANNER */
+    .site-hero{
+        height:190px;
+        background-size:auto 100%;
+        background-position:35% center;
+    }
+
     /* 8 NÚT TRÒN */
     .quick-circles{
         width:100%;
@@ -3435,7 +3432,25 @@ aside.sidebar nav.topnav a b {
     box-shadow:none !important;
     text-shadow:-1px -1px 0 #762000,
                  1px 1px 0 #762000 !important;
-}</style></style>
+}
+/* HIỂN THỊ TOÀN BỘ BANNER TRÊN ĐIỆN THOẠI */
+@media screen and (max-width:700px){
+
+    .hero-banner{
+        width:100% !important;
+        height:auto !important;
+        min-height:0 !important;
+        aspect-ratio:1817 / 576 !important;
+
+        background-size:100% 100% !important;
+        background-position:center center !important;
+        background-repeat:no-repeat !important;
+
+        overflow:hidden !important;
+    }
+
+}
+</style></style>
 </head>
 
 <body>
